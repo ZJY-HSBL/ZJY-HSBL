@@ -33,7 +33,7 @@
 <h3><a href="https://github.com/ZJY-HSBL/Renderfacet">Renderfacet</a></h3>
 <sub>DEVELOPER TOOLS · DEVELOPMENT PREVIEW</sub>
 <p>面向 VS Code 的源码优先可视化开发层。连接实时页面预览、元素检查、HTML 源码定位、受控修改与组件模板插入。</p>
-<code>TypeScript</code> <code>VS Code API</code> <code>HTML AST</code>
+<code>JavaScript</code> <code>VS Code API</code> <code>HTML AST</code>
 <p><sub>当前支持显式接入的本地网页，尚未发布 Marketplace 扩展。</sub></p>
 <a href="https://github.com/ZJY-HSBL/Renderfacet">Explore project →</a> · <a href="https://github.com/ZJY-HSBL/Renderfacet/releases">Releases</a>
 </td>
@@ -123,14 +123,14 @@
 ## 05 / Engineering toolkit
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,cpp,rust,qt,ts,vue,fastapi,docker,mysql,linux,git,github,githubactions,vscode&amp;perline=8&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,cpp,rust,qt,ts,vue,fastapi,docker,mysql,linux,git,github,githubactions,vscode&amp;perline=8&amp;theme=light" alt="Python, PyTorch, OpenCV, C++, Rust, Qt, TypeScript, Vue, FastAPI, Docker, MySQL, Linux, Git, GitHub, GitHub Actions, VS Code">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,cpp,rust,qt,js,vue,fastapi,docker,mysql,linux,git,github,githubactions,vscode&amp;perline=8&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,cpp,rust,qt,js,vue,fastapi,docker,mysql,linux,git,github,githubactions,vscode&amp;perline=8&amp;theme=light" alt="Python, PyTorch, OpenCV, C++, Rust, Qt, JavaScript, Vue, FastAPI, Docker, MySQL, Linux, Git, GitHub, GitHub Actions, VS Code">
 </picture>
 
 | Area | Tools & interests |
 | :--- | :--- |
 | Intelligent systems | PyTorch · OpenCV · LangGraph · AST-based code analysis |
-| Application engineering | Python · C/C++ · Rust · TypeScript · Qt · Vue · FastAPI |
+| Application engineering | Python · C/C++ · Rust · JavaScript · Qt · Vue · FastAPI |
 | Scientific computing | Numerical experiments · Computer vision · Parallel algorithms · OpenGL |
 | Delivery & verification | Docker · Git · GitHub Actions · Automated testing · Releases |
 
