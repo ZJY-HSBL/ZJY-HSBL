@@ -1,84 +1,148 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/header-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img width="100%" src="assets/header-light.svg" alt="海生不浪 · ZJY-HSBL — Computer vision. Useful software.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg">
+  <img width="100%" src="assets/portfolio-light.svg" alt="ZJY-HSBL — Build systems. Question assumptions.">
 </picture>
 
-[个人网站 ↗](https://zjy-hsbl.github.io/) &nbsp; / &nbsp; [知乎 ↗](https://www.zhihu.com/people/HSBLZHAOJY) &nbsp; / &nbsp; [全部仓库 ↗](https://github.com/ZJY-HSBL?tab=repositories)
+<div align="center">
 
-**海生不浪**，软件工程方向。研究计算机视觉与深度学习，也编写日常可用的桌面工具。关注目标检测、多目标跟踪、医学影像和时空建模，重视可复现的实验与可靠的工程实现。
+**海生不浪 · ZJY-HSBL**
 
-<sub>Computer vision research · Reproducible experiments · Practical software</sub>
+[Personal website](https://zjy-hsbl.github.io/) &nbsp; / &nbsp; [知乎](https://www.zhihu.com/people/HSBLZHAOJY) &nbsp; / &nbsp; [All repositories](https://github.com/ZJY-HSBL?tab=repositories)
 
-**14** 篇论文 &nbsp; · &nbsp; **2** 篇 SCI &nbsp; · &nbsp; **10** 篇 EI
+</div>
 
-> **在研** &nbsp; 多模态 MRI 脑肿瘤病灶检测与分割。
+软件工程与人工智能方向，关注 **AI Agent、开发者工具、原生桌面软件、计算机视觉与科学计算**。从系统架构、算法实现到自动化测试、实验验证与版本发布，探索能够真正运行、持续演进的软件系统。
 
-## 研究与开源
+*Building intelligent systems and useful software, with an emphasis on sound architecture, measurable evidence and reproducible engineering.*
 
-| 项目 | 研究方向 |
-| :--- | :--- |
-| **[AMFTrack ↗](https://github.com/ZJY-HSBL/AMFTrack)** | **多目标跟踪** · 自适应运动估计与多线索关联。[架构](https://github.com/ZJY-HSBL/AMFTrack/blob/main/docs/ARCHITECTURE.md) |
-| **[DynaFlux ↗](https://github.com/ZJY-HSBL/DynaFlux)** | **时空学习** · 面向交通流预测的多尺度动态图。[方法](https://github.com/ZJY-HSBL/DynaFlux/blob/main/docs/ALGORITHM_CN.md) |
-| **[ScolioVision ↗](https://github.com/ZJY-HSBL/ScolioVision)** | **医学影像交互** · 四点标注与几何 Cobb 角测量的科研原型。[研究协议](https://github.com/ZJY-HSBL/ScolioVision/blob/main/docs/RESEARCH_PROTOCOL.md) |
-| **[BoundEvo ↗](https://github.com/ZJY-HSBL/BoundEvo)** | **进化优化** · 自适应边界优化与可复现实验。[复现](https://github.com/ZJY-HSBL/BoundEvo/blob/main/docs/reproduction.md) |
+## 01 / Flagship projects
 
-## 软件作品
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ZJY-HSBL/DevGuard-Agent"><img src="https://raw.githubusercontent.com/ZJY-HSBL/DevGuard-Agent/main/media/logo.svg" width="48" alt="Reforge"></a>
+<h3><a href="https://github.com/ZJY-HSBL/DevGuard-Agent">Reforge</a></h3>
+<sub>AI ENGINEERING · DEVELOPMENT PREVIEW</sub>
+<p>证据驱动的软件修复 Agent 工作台。将代码检索、故障定位、隔离测试、候选补丁、回归验证与人工审批组织为可追踪的任务链路。</p>
+<code>LangGraph</code> <code>FastAPI</code> <code>Vue</code> <code>Docker</code>
+<p><sub>当前采用 scripted provider 验证流程，真实 LLM 接入尚待完成。</sub></p>
+<a href="https://github.com/ZJY-HSBL/DevGuard-Agent">Explore project →</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ZJY-HSBL/Renderfacet"><img src="https://raw.githubusercontent.com/ZJY-HSBL/Renderfacet/main/media/logo.svg" width="48" alt="Renderfacet"></a>
+<h3><a href="https://github.com/ZJY-HSBL/Renderfacet">Renderfacet</a></h3>
+<sub>DEVELOPER TOOLS · DEVELOPMENT PREVIEW</sub>
+<p>面向 VS Code 的源码优先可视化开发层。连接实时页面预览、元素检查、HTML 源码定位、受控修改与组件模板插入。</p>
+<code>TypeScript</code> <code>VS Code API</code> <code>HTML AST</code>
+<p><sub>当前支持显式接入的本地网页，尚未发布 Marketplace 扩展。</sub></p>
+<a href="https://github.com/ZJY-HSBL/Renderfacet">Explore project →</a> · <a href="https://github.com/ZJY-HSBL/Renderfacet/releases">Releases</a>
+</td>
+</tr>
+</table>
 
-<a href="https://github.com/ZJY-HSBL/Iterduca">
-  <img width="100%" src="https://raw.githubusercontent.com/ZJY-HSBL/Iterduca/main/docs/screenshots/overview.png" alt="Iterduca 网络路由客户端的实际界面，截图使用演示数据">
-</a>
-<sub>Iterduca · Windows 网络路由工作台，截图使用演示数据。</sub>
+## 02 / Software products
 
-- **[Iterduca](https://github.com/ZJY-HSBL/Iterduca)** — 基于 PyQt6 与 Mihomo 的网络路由客户端。配置管理、节点切换与连接查看。 [下载 ↗](https://github.com/ZJY-HSBL/Iterduca/releases)
-- **[FolderBox](https://github.com/ZJY-HSBL/FolderBox)** — 将真实文件夹变成轻量桌面容器，保存和切换整套工作区。`Python / PySide6` [下载 ↗](https://github.com/ZJY-HSBL/FolderBox/releases)
-- **[Vitrunda](https://github.com/ZJY-HSBL/Vitrunda)** — 用热区唤出、DWM 模糊与几何过渡探索原生桌面交互。`Rust / Win32` [预览版 ↗](https://github.com/ZJY-HSBL/Vitrunda/releases)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ZJY-HSBL/FolderBox"><img width="100%" src="https://raw.githubusercontent.com/ZJY-HSBL/FolderBox/main/images/screenshots/03-workspace-manager.png" alt="FolderBox running workspace manager"></a>
+<h3><a href="https://github.com/ZJY-HSBL/FolderBox">FolderBox</a></h3>
+<sub>WINDOWS DESKTOP · STABLE RELEASE</sub>
+<p>将真实磁盘目录映射为桌面容器，支持文件操作、工作区快照与快速切换。</p>
+<code>Python</code> <code>PySide6</code>
+<p><a href="https://github.com/ZJY-HSBL/FolderBox/releases">Download & releases →</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ZJY-HSBL/Iterduca"><img width="100%" src="https://raw.githubusercontent.com/ZJY-HSBL/Iterduca/main/docs/screenshots/overview.png" alt="Iterduca running network dashboard with demo data"></a>
+<h3><a href="https://github.com/ZJY-HSBL/Iterduca">Iterduca</a></h3>
+<sub>NETWORK ENGINEERING · DESKTOP CLIENT</sub>
+<p>基于独立应用层与 Mihomo 核心适配器的网络路由客户端，支持配置管理、节点切换、连接监控与进程生命周期控制。</p>
+<code>Python</code> <code>PyQt6</code> <code>Mihomo</code>
+<p><a href="https://github.com/ZJY-HSBL/Iterduca/releases">Download & releases →</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ZJY-HSBL/Celestial-Atlas"><img width="100%" src="https://github.com/ZJY-HSBL/Celestial-Atlas/releases/download/v0.7.0/CelestialAtlas-em-20240325-workbench.png" alt="Celestial Atlas native Earth–Moon workbench"></a>
+<h3><a href="https://github.com/ZJY-HSBL/Celestial-Atlas">Celestial Atlas</a></h3>
+<sub>SCIENTIFIC VISUALIZATION · PREVIEW</sub>
+<p>原生三维天文可视化工作台，使用 NASA NAIF CSPICE、JPL 星历与真实天文纹理构建地月空间场景。</p>
+<code>C++</code> <code>Qt6</code> <code>OpenGL</code> <code>SPICE</code>
+<p><a href="https://github.com/ZJY-HSBL/Celestial-Atlas/releases">Windows preview →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ZJY-HSBL/Vitrunda">Vitrunda</a></h3>
+<sub>NATIVE WINDOWS · INTERACTION PROTOTYPE</sub>
+<p>探索低开销的原生桌面交互：热区唤出、DWM 模糊、阻尼动画与反向收回，无需 Electron 或浏览器运行时。</p>
+<code>Rust</code> <code>Win32</code> <code>DWM</code>
+<p><sub>当前为交互预览；完整液态玻璃渲染器仍在开发。</sub></p>
+<p><a href="https://github.com/ZJY-HSBL/Vitrunda/releases">Preview releases →</a></p>
+</td>
+</tr>
+</table>
 
-## 代表论文
+<sub>FolderBox 与 Iterduca 截图采用演示数据；Celestial Atlas 截图来自项目发布版本。</sub>
 
-**第一作者 / First author**
+## 03 / Research lab
 
-- [Efficient Multi-Object Tracking in Traffic Surveillance based on Adaptive FairMot and Low-Confidence Matching](https://doi.org/10.1109/ISPP69262.2026.11542983)<br>
-  <sub>ISPP 2026 · 多目标跟踪</sub>
-- [A Lightweight Face Detection Framework Based on ShuffleNet and Coordinate Attention](https://doi.org/10.1109/GAIIS69281.2026.11519106)<br>
-  <sub>GAIIS 2026 · 轻量化目标检测</sub>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ZJY-HSBL/StellarWeave"><img width="100%" src="https://raw.githubusercontent.com/ZJY-HSBL/StellarWeave/main/docs/results/real_spatial_v18/tile_block_recovery_intervals.png" alt="StellarWeave measured HST artificial-star recovery experiment"></a>
+<h3><a href="https://github.com/ZJY-HSBL/StellarWeave">StellarWeave</a></h3>
+<sub>ASTRONOMICAL IMAGE PROCESSING</sub>
+<p>研究拥挤星场中的暗弱源检测、星源解混与测量可靠性。基于真实 HST 观测开展人工星注入、空间分块统计与跨星团对照。</p>
+<p><sub>科研原型；现有证据不代表已训练神经网络或科学级测光能力。</sub></p>
+<a href="https://github.com/ZJY-HSBL/StellarWeave">Experiments & evidence →</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ZJY-HSBL/Flowcore"><img width="100%" src="https://raw.githubusercontent.com/ZJY-HSBL/Flowcore/main/assets/flowcore-pipeline.svg" alt="FlowCore structured operators and parallel scan architecture"></a>
+<h3><a href="https://github.com/ZJY-HSBL/Flowcore">FlowCore</a></h3>
+<sub>NEURAL COMPUTATION · PARALLEL ALGORITHMS</sub>
+<p>探索持久状态神经计算、结构化仿射动力学、动态路由与关联算子的并行前缀扫描。扫描具备 O(T) 算子组合次数与 O(log T) 依赖深度。</p>
+<p><sub>科研原型；合成任务结果不代表通用模型优势或 GPU 加速。</sub></p>
+<a href="https://github.com/ZJY-HSBL/Flowcore/blob/main/docs/RESULTS.md">Measured results →</a> · <a href="https://github.com/ZJY-HSBL/Flowcore">Source</a>
+</td>
+</tr>
+</table>
 
-<details>
-<summary><b>期刊论文 / Journal papers</b></summary>
+## 04 / Selected publications
 
-- [ABCP-YOLO11: An Attention-Enhanced Framework for Intelligent Fracture Detection](https://doi.org/10.1007/s11760-026-05303-8)<br>
-  <sub>Signal, Image and Video Processing · 2026 · 第四作者 / Fourth author</sub>
-- [SNEIF-YOLO11: A Lightweight Real-Time Framework for Fighting Behavior Detection](https://doi.org/10.1007/s11760-025-04731-2)<br>
-  <sub>Signal, Image and Video Processing · 2025 · 第二作者 / Second author</sub>
+**First author**
 
-</details>
+- [Efficient Multi-Object Tracking in Traffic Surveillance based on Adaptive FairMot and Low-Confidence Matching](https://doi.org/10.1109/ISPP69262.2026.11542983) — ISPP 2026 · Multi-object tracking
+- [A Lightweight Face Detection Framework Based on ShuffleNet and Coordinate Attention](https://doi.org/10.1109/GAIIS69281.2026.11519106) — GAIIS 2026 · Lightweight detection
 
-## 荣誉与技术
+**Journal papers**
 
-- **2025 · 国家二等奖** — 全国大学生数学建模竞赛（高教社杯）本科组。
-- **2025 · 国家三等奖** — 第十七届全国大学生数学竞赛（非数学 A 类）。
-- **2026 · 省二等奖** — 江苏省高等学校第二十三届高等数学竞赛本科一级 A。
+- [SNEIF-YOLO11: A Lightweight Real-Time Framework for Fighting Behavior Detection](https://doi.org/10.1007/s11760-025-04731-2) — Signal, Image and Video Processing, 2025 · Second author
+- [ABCP-YOLO11: An Attention-Enhanced Framework for Intelligent Fracture Detection](https://doi.org/10.1007/s11760-026-05303-8) — Signal, Image and Video Processing, 2026 · Fourth author
 
-<details>
-<summary>技术栈 / Toolbox</summary>
+**Selected honors:** 2025 全国大学生数学建模竞赛国家二等奖 · 2025 全国大学生数学竞赛国家三等奖 · 2026 江苏省高等数学竞赛省二等奖
+
+## 05 / Engineering toolkit
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,qt,rust,flask,java,c,cpp,mysql,linux,git,github,nginx,vscode&amp;perline=8&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,qt,rust,flask,java,c,cpp,mysql,linux,git,github,nginx,vscode&amp;perline=8&amp;theme=light" alt="Python, PyTorch, OpenCV, scikit-learn, Qt, Rust, Flask, Java, C, C++, MySQL, Linux, Git, GitHub, Nginx, VS Code">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,cpp,rust,qt,ts,vue,fastapi,docker,mysql,linux,git,github,githubactions,vscode&amp;perline=8&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,cpp,rust,qt,ts,vue,fastapi,docker,mysql,linux,git,github,githubactions,vscode&amp;perline=8&amp;theme=light" alt="Python, PyTorch, OpenCV, C++, Rust, Qt, TypeScript, Vue, FastAPI, Docker, MySQL, Linux, Git, GitHub, GitHub Actions, VS Code">
 </picture>
 
-**AI & Vision** · Python / PyTorch / OpenCV / scikit-learn<br>
-**Desktop** · PyQt6 / PySide6 / Rust / Win32<br>
-**Engineering** · Flask / Java / C / C++ / MySQL / Linux / Git / GitHub / Nginx / VS Code
+| Area | Tools & interests |
+| :--- | :--- |
+| Intelligent systems | PyTorch · OpenCV · LangGraph · AST-based code analysis |
+| Application engineering | Python · C/C++ · Rust · TypeScript · Qt · Vue · FastAPI |
+| Scientific computing | Numerical experiments · Computer vision · Parallel algorithms · OpenGL |
+| Delivery & verification | Docker · Git · GitHub Actions · Automated testing · Releases |
 
-</details>
-
-## 持续构建
+## 06 / Building continuously
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZJY-HSBL/ZJY-HSBL/output/github-contribution-grid-snake-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/ZJY-HSBL/ZJY-HSBL/output/github-contribution-grid-snake.svg" alt="GitHub 贡献贪吃蛇动画 / Animated contribution history">
+  <img width="100%" src="https://raw.githubusercontent.com/ZJY-HSBL/ZJY-HSBL/output/github-contribution-grid-snake.svg" alt="GitHub contribution history">
 </picture>
 
-<sub>Research · Engineering · Reproducibility</sub>
+<div align="center">
+
+<sub>Research with evidence. Engineer with discipline. Build for real use.</sub>
+
+</div>
