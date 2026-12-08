@@ -4,7 +4,7 @@
 
 [个人网站](https://zjy-hsbl.github.io/) &nbsp;·&nbsp; [知乎](https://www.zhihu.com/people/HSBLZHAOJY) &nbsp;·&nbsp; [全部仓库](https://github.com/ZJY-HSBL?tab=repositories)
 
-## Software
+## Selected projects
 
 <table>
 <tr>
@@ -93,7 +93,3 @@
 
 全国大学生数学建模竞赛国家二等奖 · 全国大学生数学竞赛国家三等奖
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZJY-HSBL/ZJY-HSBL/output/github-contribution-grid-snake-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/ZJY-HSBL/ZJY-HSBL/output/github-contribution-grid-snake.svg" alt="GitHub contributions">
-</picture>
