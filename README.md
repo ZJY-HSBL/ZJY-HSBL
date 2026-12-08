@@ -1,10 +1,10 @@
 # 海生不浪 <sub> / ZJY-HSBL</sub>
 
-软件工程本科生，研究计算机视觉与深度学习，也做桌面软件、开发者工具和科学计算项目。
+软件工程本科生，研究方向为计算机视觉与深度学习。
 
 [Website](https://zjy-hsbl.github.io/) &nbsp;·&nbsp; [知乎](https://www.zhihu.com/people/HSBLZHAOJY) &nbsp;·&nbsp; [Repositories](https://github.com/ZJY-HSBL?tab=repositories)
 
-## Selected work
+## Projects
 
 <table>
 <tr>
@@ -39,7 +39,7 @@
 
 <sub>FolderBox 和 Iterduca 为实际程序运行截图（演示数据）；StellarWeave 为真实 HST 数据实验图。</sub>
 
-### Also building
+### In development
 
 <table>
 <tr>
@@ -64,4 +64,4 @@
 
 全国大学生数学建模竞赛国家二等奖 · 全国大学生数学竞赛国家三等奖
 
-<!-- Layout adapted from editorial portfolio patterns: https://github.com/beydemirfurkan/awesome-github-profile -->
+<!-- Layout reference: https://github.com/beydemirfurkan/awesome-github-profile -->
