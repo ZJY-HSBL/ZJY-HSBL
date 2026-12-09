@@ -8,14 +8,14 @@
 
 <table>
 <tr>
-<td width="50%" valign="middle">
+<td width="50%" valign="top">
 <a href="https://github.com/ZJY-HSBL/FolderBox"><img src="https://raw.githubusercontent.com/ZJY-HSBL/FolderBox/main/assets/app.png" width="88" alt="FolderBox logo"></a>
 <h3><a href="https://github.com/ZJY-HSBL/FolderBox">FolderBox</a></h3>
 <p>将磁盘目录放在 Windows 桌面上，支持文件操作、工作区保存与切换。</p>
 <sub>Python · PySide6 · <a href="https://github.com/ZJY-HSBL/FolderBox/releases/tag/v1.12.0">v1.12.0 / 下载</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ZJY-HSBL/Iterduca"><img src="https://raw.githubusercontent.com/ZJY-HSBL/Iterduca/main/docs/screenshots/overview.png" width="100%" alt="Iterduca"></a>
+<a href="https://github.com/ZJY-HSBL/Iterduca"><img src="https://raw.githubusercontent.com/ZJY-HSBL/Iterduca/main/docs/branding/logo.png" width="88" alt="Iterduca logo"></a>
 <h3><a href="https://github.com/ZJY-HSBL/Iterduca">Iterduca</a></h3>
 <p>Mihomo 桌面客户端，管理订阅、路由规则、连接、TUN 及核心进程。</p>
 <sub>Python · PyQt6 · <a href="https://github.com/ZJY-HSBL/Iterduca/releases/tag/v1.10.0">v1.10.0 / 下载</a></sub>
@@ -23,7 +23,6 @@
 </tr>
 </table>
 
-<sub>Iterduca 为实际程序运行截图（演示数据）。</sub>
 
 ## Developer tools
 
