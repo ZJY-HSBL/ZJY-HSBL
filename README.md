@@ -65,18 +65,12 @@
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/ZJY-HSBL/LONGDAO"><img src="https://raw.githubusercontent.com/ZJY-HSBL/LONGDAO/main/assets/logo.svg" width="96" alt="LONGDAO"></a>
-<h3><a href="https://github.com/ZJY-HSBL/LONGDAO">龍纛 · LONGDAO</a></h3>
-<p>建炎元年（1127），冷兵器战争角色扮演游戏。</p>
-<p>已连接早期战役、三维战场、战后结算与存档。</p>
-<sub><a href="https://github.com/ZJY-HSBL/LONGDAO/releases/tag/v0.7.0">v0.7.0 / 技术预览</a> · <a href="https://longdao.haishengbulang.cn/">官网</a></sub>
-</td>
-<td width="50%" align="center" valign="top">
+<td width="34%" align="center" valign="middle">
 <a href="https://github.com/ZJY-HSBL/DeadThrottle"><img src="https://raw.githubusercontent.com/ZJY-HSBL/DeadThrottle/main/public/art/logo.svg" width="230" alt="DeadThrottle"></a>
+</td>
+<td valign="middle">
 <h3><a href="https://github.com/ZJY-HSBL/DeadThrottle">DeadThrottle</a></h3>
-<p>横版废土车辆生存游戏。</p>
-<p>独立实现车辆物理、燃油消耗、碰撞、车库升级与存档，参考同类游戏玩法。</p>
+<p>横版废土车辆生存游戏。独立实现车辆物理、燃油消耗、碰撞、车库升级与存档，参考同类游戏玩法。</p>
 <sub><a href="https://github.com/ZJY-HSBL/DeadThrottle/releases/tag/v0.14.1-alpha">v0.14.1-alpha</a> · <a href="https://deadthrottle.haishengbulang.cn/">官网</a></sub>
 </td>
 </tr>
@@ -84,26 +78,14 @@
 
 ## Research
 
-<table>
-<tr>
-<td width="45%" valign="middle"><a href="https://github.com/ZJY-HSBL/StellarWeave"><img src="https://raw.githubusercontent.com/ZJY-HSBL/StellarWeave/main/docs/results/real_spatial_v18/tile_block_recovery_intervals.png" width="100%" alt="StellarWeave"></a></td>
-<td valign="middle">
-<h3><a href="https://github.com/ZJY-HSBL/StellarWeave">StellarWeave · 星织</a></h3>
-<p>拥挤星场检测、解混与测量可靠性研究。使用三个球状星团的真实 HST 观测，进行人工星注入和空间分块统计。</p>
-<sub>864 次人工星注入尝试 / 288 个不同像素位置 · <a href="https://github.com/ZJY-HSBL/StellarWeave/releases">实验版本</a></sub>
-</td>
-</tr>
-<tr>
-<td valign="middle"><a href="https://github.com/ZJY-HSBL/Flowcore"><img src="https://raw.githubusercontent.com/ZJY-HSBL/Flowcore/main/assets/flowcore-pipeline.svg" width="100%" alt="Flowcore"></a></td>
-<td valign="middle">
-<h3><a href="https://github.com/ZJY-HSBL/Flowcore">FlowCore</a></h3>
-<p>基于结构化仿射状态转移、动态路由与并行前缀扫描的神经计算研究。</p>
-<sub>PyTorch · <a href="https://github.com/ZJY-HSBL/Flowcore/blob/main/docs/RESULTS.md">合成任务实验记录</a></sub>
-</td>
-</tr>
-</table>
-
-<sub>以上为科研原型，实验结果以各仓库公开的实验协议和记录为准。</sub>
+| Project | Research direction |
+| :--- | :--- |
+| **[STAMP-RIFT](https://github.com/ZJY-HSBL/STAMP-RIFT)** | 基于 STAMP、犹豫模糊信息与稳健 TOPSIS 的应急管理能力评估；合成数据实验。 |
+| **[SPVC-FTS](https://github.com/ZJY-HSBL/SPVC-FTS)** | 两阶段半参数变系数模糊时间序列模型的独立实现与样本内拟合实验。 |
+| **[HashFrontier](https://github.com/ZJY-HSBL/HashFrontier)** | 散列表实现与性能对照；统一动态更新轨迹、查询正确性和失败率分析。 |
+| **[AutoSciOpt](https://github.com/ZJY-HSBL/AutoSciOpt)** | 非公开研究项目（Private repository）。 |
+| **[SAGE-Seg](https://github.com/ZJY-HSBL/SAGE-Seg)** | 半监督语义分割方法的独立实现，涉及 EMA 教师–学生架构、语义一致性、区域过滤和置信度门控。 |
+| **[FlowCore](https://github.com/ZJY-HSBL/Flowcore)** | 结构化仿射状态转移、动态路由与并行前缀扫描的神经计算研究。 |
 
 ### Selected papers
 
