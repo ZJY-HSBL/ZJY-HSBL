@@ -9,6 +9,7 @@
 <table>
 <tr>
 <td width="50%" valign="middle">
+<a href="https://github.com/ZJY-HSBL/FolderBox"><img src="https://raw.githubusercontent.com/ZJY-HSBL/FolderBox/main/assets/app.png" width="88" alt="FolderBox logo"></a>
 <h3><a href="https://github.com/ZJY-HSBL/FolderBox">FolderBox</a></h3>
 <p>将磁盘目录放在 Windows 桌面上，支持文件操作、工作区保存与切换。</p>
 <sub>Python · PySide6 · <a href="https://github.com/ZJY-HSBL/FolderBox/releases/tag/v1.12.0">v1.12.0 / 下载</a></sub>
