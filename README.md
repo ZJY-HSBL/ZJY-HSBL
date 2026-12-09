@@ -71,10 +71,24 @@
 | **[SAGE-Seg](https://github.com/ZJY-HSBL/SAGE-Seg)** | 半监督语义分割方法的独立实现，涉及 EMA 教师–学生架构、语义一致性、区域过滤和置信度门控。 |
 | **[FlowCore](https://github.com/ZJY-HSBL/Flowcore)** | 结构化仿射状态转移、动态路由与并行前缀扫描的神经计算研究。 |
 
-### Selected papers
+## Publications
 
-- [Efficient Multi-Object Tracking in Traffic Surveillance based on Adaptive FairMot and Low-Confidence Matching](https://doi.org/10.1109/ISPP69262.2026.11542983) · ISPP 2026 · 第一作者
-- [A Lightweight Face Detection Framework Based on ShuffleNet and Coordinate Attention](https://doi.org/10.1109/GAIIS69281.2026.11519106) · GAIIS 2026 · 第一作者
-- [SNEIF-YOLO11: A Lightweight Real-Time Framework for Fighting Behavior Detection](https://doi.org/10.1007/s11760-025-04731-2) · Signal, Image and Video Processing · 第二作者
+### Journal articles · SCI (SCIE)
+
+- [ABCP-YOLO11: an attention-enhanced framework for intelligent fracture detection](https://doi.org/10.1007/s11760-026-05303-8)<br>
+  <sub>Signal, Image and Video Processing · 2026 · 第四作者</sub>
+- [SNEIF-YOLO11: A Lightweight real-time framework for fighting behavior detection](https://doi.org/10.1007/s11760-025-04731-2)<br>
+  <sub>Signal, Image and Video Processing · 2025 · 第二作者</sub>
+
+### Conference papers · First author
+
+- [Efficient Multi-Object Tracking in Traffic Surveillance Based on Adaptive FairMot and Lowconfidence Matching](https://doi.org/10.1109/ISPP69262.2026.11542983)<br>
+  <sub>International Conference on Image, Signal Processing and Pattern Recognition (ISPP) · 2026 · 第一作者</sub>
+- [A Lightweight Face Detection Framework Based on ShuffleNet and Coordinate Attention](https://doi.org/10.1109/GAIIS69281.2026.11519106)<br>
+  <sub>International Conference on Generative Artificial Intelligence and Information Security (GAIIS) · 2026 · 第一作者</sub>
+- [Research on Security Enhancement and Personalized Configuration of Printing Services Based on Blockchain Technology](https://doi.org/10.1109/EEICE65049.2025.11034267)<br>
+  <sub>International Conference on Electrical, Electronic Information and Communication Engineering (EEICE) · 2025 · 第一作者</sub>
+
+### Honors
 
 全国大学生数学建模竞赛国家二等奖 · 全国大学生数学竞赛国家三等奖
