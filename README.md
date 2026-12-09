@@ -85,6 +85,29 @@
 - [Research on Security Enhancement and Personalized Configuration of Printing Services Based on Blockchain Technology](https://doi.org/10.1109/EEICE65049.2025.11034267)<br>
   <sub>会议 · International Conference on Electrical, Electronic Information and Communication Engineering (EEICE) · 2025 · 第一作者</sub>
 
-### Honors
+## Honors
 
-全国大学生数学建模竞赛国家二等奖 · 全国大学生数学竞赛国家三等奖
+| Year | Competition | Award |
+| :--- | :--- | :--- |
+| 2025 | 高教社杯全国大学生数学建模竞赛 | **国家级二等奖** |
+| 2025 | 第十七届全国大学生数学竞赛 | **国家级三等奖** |
+| 2026 | 江苏省高等学校第二十三届高等数学竞赛（本科一级A） | 省级二等奖 |
+| 2025 | 第十九届“挑战杯”全国大学生课外学术科技作品竞赛 | 省级三等奖 |
+| 2025 | 第十二届江苏省大学生计算机设计大赛 | 省级三等奖 |
+
+## Research projects
+
+| Year | Project | Program / Role |
+| :--- | :--- | :--- |
+| 2024 | 数字化升级：云计算与区块链技术赋能智能打印机 | 省级大学生创新创业项目 · **负责人** |
+| 2026 | 基于多模态特征融合的脑肿瘤MRI病灶检测与分割系统研究 | 校级大学生创新创业项目 · **负责人** |
+| 2024 | 基于YOLO11和FairMOT的交通场景多目标检测与跟踪系统 | 新质生产力创新人才“苗苗培育工程” · **负责人** |
+
+## Software copyrights
+
+- 智能打印设备辅助交互软件 V1.0
+- 基于YOLO11和FairMOT的交通场景多目标检测与跟踪系统 V1.0
+- 骨折智能识别系统 V1.0
+- 脊柱智护AI康复专家小程序 V1.0
+
+<sub>Selected software copyrights · 共 7 项软件著作权</sub>
