@@ -8,8 +8,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ZJY-HSBL/FolderBox"><img src="https://raw.githubusercontent.com/ZJY-HSBL/FolderBox/main/images/screenshots/03-workspace-manager.png" width="100%" alt="FolderBox"></a>
+<td width="50%" valign="middle">
 <h3><a href="https://github.com/ZJY-HSBL/FolderBox">FolderBox</a></h3>
 <p>将磁盘目录放在 Windows 桌面上，支持文件操作、工作区保存与切换。</p>
 <sub>Python · PySide6 · <a href="https://github.com/ZJY-HSBL/FolderBox/releases/tag/v1.12.0">v1.12.0 / 下载</a></sub>
@@ -21,24 +20,9 @@
 <sub>Python · PyQt6 · <a href="https://github.com/ZJY-HSBL/Iterduca/releases/tag/v1.10.0">v1.10.0 / 下载</a></sub>
 </td>
 </tr>
-<tr>
-<td colspan="2">
-<table>
-<tr>
-<td width="56%" valign="middle"><a href="https://github.com/ZJY-HSBL/Celestial-Atlas"><img src="https://github.com/ZJY-HSBL/Celestial-Atlas/releases/download/v0.9.0/CelestialAtlas-solar-3d.png" width="100%" alt="Celestial-Atlas"></a></td>
-<td valign="middle">
-<h3><a href="https://github.com/ZJY-HSBL/Celestial-Atlas">Celestial Atlas · 天穹图鉴</a></h3>
-<p>使用 NASA 观测纹理与 JPL 星历的天文软件。实现地月渲染、太阳系位置计算、三维导航及历史轨迹采样。</p>
-<sub>C++ · Qt6 · OpenGL · CSPICE</sub><br>
-<sub><a href="https://github.com/ZJY-HSBL/Celestial-Atlas/releases/tag/v0.9.0">v0.9.0 / Windows 预览版</a></sub>
-</td>
-</tr>
-</table>
-</td>
-</tr>
 </table>
 
-<sub>FolderBox、Iterduca 为实际程序运行截图（演示数据）；Celestial Atlas 为 v0.9.0 发布版截图，天体标记大小不代表实际比例。</sub>
+<sub>Iterduca 为实际程序运行截图（演示数据）。</sub>
 
 ## Developer tools
 
