@@ -73,21 +73,17 @@
 
 ## Publications
 
-### Journal articles · SCI (SCIE)
-
 - [ABCP-YOLO11: an attention-enhanced framework for intelligent fracture detection](https://doi.org/10.1007/s11760-026-05303-8)<br>
-  <sub>Signal, Image and Video Processing · 2026 · 第四作者</sub>
+  <sub>SCI · Signal, Image and Video Processing · 2026 · 第四作者</sub>
 - [SNEIF-YOLO11: A Lightweight real-time framework for fighting behavior detection](https://doi.org/10.1007/s11760-025-04731-2)<br>
-  <sub>Signal, Image and Video Processing · 2025 · 第二作者</sub>
-
-### Conference papers · First author
+  <sub>SCI · Signal, Image and Video Processing · 2025 · 第二作者</sub>
 
 - [Efficient Multi-Object Tracking in Traffic Surveillance Based on Adaptive FairMot and Lowconfidence Matching](https://doi.org/10.1109/ISPP69262.2026.11542983)<br>
-  <sub>International Conference on Image, Signal Processing and Pattern Recognition (ISPP) · 2026 · 第一作者</sub>
+  <sub>会议 · International Conference on Image, Signal Processing and Pattern Recognition (ISPP) · 2026 · 第一作者</sub>
 - [A Lightweight Face Detection Framework Based on ShuffleNet and Coordinate Attention](https://doi.org/10.1109/GAIIS69281.2026.11519106)<br>
-  <sub>International Conference on Generative Artificial Intelligence and Information Security (GAIIS) · 2026 · 第一作者</sub>
+  <sub>会议 · International Conference on Generative Artificial Intelligence and Information Security (GAIIS) · 2026 · 第一作者</sub>
 - [Research on Security Enhancement and Personalized Configuration of Printing Services Based on Blockchain Technology](https://doi.org/10.1109/EEICE65049.2025.11034267)<br>
-  <sub>International Conference on Electrical, Electronic Information and Communication Engineering (EEICE) · 2025 · 第一作者</sub>
+  <sub>会议 · International Conference on Electrical, Electronic Information and Communication Engineering (EEICE) · 2025 · 第一作者</sub>
 
 ### Honors
 
