@@ -1,6 +1,6 @@
 # 海生不浪 <sub>/ ZJY-HSBL</sub>
 
-软件工程本科生，研究方向为计算机视觉与深度学习。业余开发桌面软件、VS Code 插件和游戏。
+软件工程本科生，研究方向为计算机视觉与深度学习。
 
 [个人网站](https://zjy-hsbl.github.io/) · [知乎](https://www.zhihu.com/people/HSBLZHAOJY) · [全部仓库](https://github.com/ZJY-HSBL?tab=repositories)
 
